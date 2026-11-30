@@ -159,10 +159,11 @@ If you add a probe, cache it the same way or accept the layout cost.
 ## UI conventions
 
 - All UI is prefixed `rg-` and scoped to a panel element; no global CSS.
-- The visual language comes from the archived redgifs.com pages: DM Sans,
-  `#0f0f0f` page and `#191919` card surfaces, white-alpha borders, 12–20px
-  radii, pill buttons and `#ebfa63` as the selected/brand accent. Functional
-  colors (success / warning / error) stay semantic.
+- The visual language follows the shadcn/ui default theme ("new-york", dark):
+  system-ui font stack, `#09090b` background and `#18181b` card surfaces,
+  `rgba(255,255,255,0.1)` borders, 6–8px radii (`--radius: 0.5rem`) and
+  `#fafafa` primary on `#09090b` foreground for selected/primary actions.
+  Functional colors (success / warning / destructive) stay semantic.
 - Both panels share `rg-panel` / `rg-panel-anim` / `rg-card` / `rg-row` /
   `rg-badge` / `rg-switch` / `rg-icobtn` from the single stylesheet in
   `40-ui.js`. `RG.ICONS` entries are complete `<svg>` strings; `RG.svg()` also

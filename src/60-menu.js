@@ -2,8 +2,8 @@
  * RG · 60 MENU
  * The CONTROL CENTER overlay: master toggle, speed, automation grid,
  * unified blocklist & filler switches. Built lazily on first open.
- * Visual language mirrors redgifs.com: DM Sans, #0f0f0f/#191919 surfaces,
- * pill controls and #ebfa63 as the selected/primary accent.
+ * Visual language follows the shadcn/ui default theme (dark): zinc-950
+ * surfaces, 6-8px radii, #fafafa primary and Inter/system font stack.
  * ========================================================================== */
 (function (RG) {
     'use strict';

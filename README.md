@@ -3,8 +3,8 @@
 Tampermonkey userscript that automates navigation on redgifs.com: creative
 bullet-time sequencing, time jumps, loop modes, speed control, and one blocklist
 that handles both creators and feed filler modules. The CONTROL CENTER and the
-AUTONAV panel use the redgifs.com design system (DM Sans, dark surfaces, pill
-controls, `#ebfa63` accent) and keep their positions across sessions.
+AUTONAV panel use the shadcn/ui default look (dark zinc theme, rounded-md
+controls, `#fafafa` primary accent) and keep their positions across sessions.
 
 ## Install
 
